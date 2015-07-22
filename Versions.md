@@ -6,7 +6,6 @@ We use the subversion repository to host files. Releases are named by date relea
 
 
 # OGMS Ontology URI #
-
   * http://purl.obolibrary.org/obo/ogms.owl
   * OBO format version (but beware bogus BFO ids) http://purl.obolibrary.org/obo/ogms.obo
 
@@ -15,13 +14,14 @@ Always points to latest dated version.
 # Allocated PURLs #
 
 ## Version "0.2" ##
-  * http://purl.obolibrary.org/obo/ogms/2009-08-07/ogms.owl
-  * http://purl.obolibrary.org/obo/ogms/2009-08-07/ogms.obo
+
+  * https://github.com/OGMS/ogms/blob/releases/2009-08-07/ogms.owl
+  * https://github.com/OGMS/ogms/blob/releases/2009-08-07/ogms.obo
 
 ## Version "0.3" ##
 
-  * http://ogms.googlecode.com/svn/releases/2009-12-03/ontology/ogms.owl
-  * http://ogms.googlecode.com/svn/releases/2009-12-03/ontology/ogms.obo
+  * https://github.com/OGMS/ogms/blob/releases/2009-12-03/ontology/ogms.owl
+  * https://github.com/OGMS/ogms/blob/releases/2009-12-03/ontology/ogms.obo
 
 ## Version "0.4" ##
 
