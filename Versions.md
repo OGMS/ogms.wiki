@@ -42,16 +42,19 @@ Always points to latest dated version.
 
 ## Version "0.7" ##
 Note: PURL service down for adding new PURLs...here are the googlecode paths
-  * http://ogms.googlecode.com/svn/releases/2010-11-18/ontology/ogms.owl
-  * http://ogms.googlecode.com/svn/releases/2010-11-18/ontology/ogms.obo
+  * https://github.com/OGMS/ogms/blob/releases/2010-11-18/ontology/ogms.owl
+  * https://github.com/OGMS/ogms/blob/releases/2010-11-18/ontology/ogms.obo
 
 ## Version "0.8" ##
-  * http://ogms.googlecode.com/svn/releases/2011-02-21/ontology/ogms.owl
-  * http://ogms.googlecode.com/svn/releases/2011-02-21/ontology/ogms.obo
+
+  * https://github.com/OGMS/ogms/blob/releases/2011-02-21/ontology/ogms.owl
+  * https://github.com/OGMS/ogms/blob/releases/2011-02-21/ontology/ogms.obo
+
 
 ## Version "0.9" ##
-  * http://ogms.googlecode.com/svn/releases/2011-09-20/ontology/ogms.owl
-  * http://ogms.googlecode.com/svn/releases/2011-09-20/ontology/ogms.obo
+
+  * https://github.com/OGMS/ogms/blob/releases/2011-09-20/ontology/ogms.owl
+  * https://github.com/OGMS/ogms/blob/releases/2011-09-20/ontology/ogms.obo
 
 
 # OWL 1 usage #
